@@ -1,8 +1,19 @@
 {
-  "updated": "2026-11-29T00:22:48Z",
-  "updated_utc": "2026-11-29T00:22:48Z",
+  "updated": "2026-11-29T08:33:01Z",
+  "updated_utc": "2026-11-29T08:33:01Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+      "link": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+      "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030 A fund set up after Sir David Attenborough’s revelations of marine pol",
+      "date": "2026-11-29T08:00:04Z",
+      "image": "https://i.guim.co.uk/img/media/2a84bce99e56f1e7db5bbc289d4113bd16ea68c2/0_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=c2a18d76741e7c962b8e152bb3df6d34",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-11-29T08:32:45Z"
+    },
     {
       "title": "Tarantulas, scorpions and centipedes worth a total of £75,000 found in travellers' luggage – video",
       "link": "https://www.theguardian.com/environment/video/2026/nov/28/75000-worth-of-tarantulas-scorpions-and-centipedes-found-in-travellers-luggage-video",
@@ -5487,17 +5498,6 @@
       "summary": "Archaeologists teamed up with a coroner to determine that the \"Ballymacombs More Woman\" was just 15 to 22 years old when she was beheaded in what seems to be an Iron Age ritual sac",
       "date": "2026-11-18T20:36:20Z",
       "image": "https://th-thumbnailer.cdn-si-edu.com/e3vATf4hyQVT8Ij1lHDg8x8xTYU=/420x240/filters:focal(1250x833:1251x834)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3e/98/3e98f196-7b63-4d64-8c49-649328b9d7cd/irish.png",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-11-18T21:46:07Z"
-    },
-    {
-      "title": "They’re Not on the Payroll, but Bodega Cats Are Some of New York City’s Most Beloved Employees",
-      "link": "https://www.smithsonianmag.com/travel/theyre-not-on-the-payroll-but-bodega-cats-are-some-of-new-york-citys-most-beloved-employees-180989882/",
-      "summary": "The working cats are fixtures of daily life at corner stores across the five boroughs. Now, a new book is documenting their stories",
-      "date": "2026-11-18T20:35:48Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/b_IIZbbAk_PiLqGF5kGsUk7mQU4=/420x240/filters:focal(1658x1524:1659x1525)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dd/2d/dd2dfd0e-d2b5-4395-b239-802b546fde7c/prince_-_soho.jpg",
       "name": "Smithsonian",
       "category": "insects",
       "color": 10,
