@@ -1,8 +1,19 @@
 {
-  "updated": "2026-11-28T18:46:26Z",
-  "updated_utc": "2026-11-28T18:46:26Z",
+  "updated": "2026-11-29T00:22:48Z",
+  "updated_utc": "2026-11-29T00:22:48Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Tarantulas, scorpions and centipedes worth a total of £75,000 found in travellers' luggage – video",
+      "link": "https://www.theguardian.com/environment/video/2026/nov/28/75000-worth-of-tarantulas-scorpions-and-centipedes-found-in-travellers-luggage-video",
+      "summary": "Peruvian authorities seized 677 live wild animals from the checked luggage of two Chinese nationals at Lima's Jorge Chávez international airport. The haul included 386 tarantulas, ",
+      "date": "2026-11-28T19:28:50Z",
+      "image": "https://i.guim.co.uk/img/media/26f2729a70c0d8a7d0bf9d68d62f6874478717a0/341_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=8e2c7bcc64c51f2ab6e4c4c7b2e3fcdf",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-11-29T00:22:32Z"
+    },
     {
       "title": "Did Chicken, Alaska Really Get Its Name Because Nobody Could Spell Ptarmigan?",
       "link": "https://www.10000birds.com/did-chicken-alaska-really-get-its-name-because-nobody-could-spell-ptarmigan.htm?utm_source=rss&utm_medium=rss&utm_campaign=did-chicken-alaska-really-get-its-name-because-nobody-could-spell-ptarmigan",
@@ -5487,17 +5498,6 @@
       "summary": "The working cats are fixtures of daily life at corner stores across the five boroughs. Now, a new book is documenting their stories",
       "date": "2026-11-18T20:35:48Z",
       "image": "https://th-thumbnailer.cdn-si-edu.com/b_IIZbbAk_PiLqGF5kGsUk7mQU4=/420x240/filters:focal(1658x1524:1659x1525)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dd/2d/dd2dfd0e-d2b5-4395-b239-802b546fde7c/prince_-_soho.jpg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-11-18T21:46:07Z"
-    },
-    {
-      "title": "A Gene Variant Inherited From Neanderthals Might Affect Modern Humans' Brain Size and Provide Protection Against Schizophrenia",
-      "link": "https://www.smithsonianmag.com/smart-news/a-gene-variant-inherited-from-neanderthals-might-affect-modern-humans-brain-size-and-provide-protection-against-schizophrenia-180989893/",
-      "summary": "About 20 percent of people alive today with European ancestry carry at least one copy of the variant, according to a new study. It's associated with a smaller occipital lobe, a reg",
-      "date": "2026-11-18T19:57:10Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/9ARMVgWmnKtvrI9RjFQ4_Fn7ZoE=/420x240/filters:focal(2561x1708:2562x1709)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/60/60/6060d5a5-c7d0-4437-862b-4783d2c40b8e/neanderthal-skulls.jpg",
       "name": "Smithsonian",
       "category": "insects",
       "color": 10,
