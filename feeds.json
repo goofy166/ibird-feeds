@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-05T16:59:14Z",
-  "updated_utc": "2026-12-05T16:59:14Z",
+  "updated": "2026-12-05T23:06:58Z",
+  "updated_utc": "2026-12-05T23:06:58Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Opinion: The American wilderness is under attack like never before",
+      "link": "https://www.mercurynews.com/2026/11/24/commentary-the-american-wilderness-is-under-attack-like-never-before-2/",
+      "summary": "Executive rollbacks on roadless areas and species mandates threaten to unravel decades of conservation efforts.",
+      "date": "Tue, 24 Nov 2026 11Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/11/202611200430MCT_____PHOTO____OPED-ENV-US-WILDERNESS-COMMENTARY-FILEPIC-GET.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2026-12-05T23:06:47Z"
+    },
+    {
+      "title": "Virus found in California for first time after 220 fish die at Northern California lake",
+      "link": "https://www.mercurynews.com/2026/11/13/virus-found-in-california-for-first-time-after-220-fish-die-at-nevada-county-lake-2/",
+      "summary": "The virus poses no health risks to people who eat infected fish or swim in or drink infected water, the Department of Fish and Wildlife said.",
+      "date": "2026-11-13T15:49:06Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/11/202611121707MCT_____PHOTO____US-NEWS-CALIF-ENV-FISH-VIRUS-FILEPIC-MCT.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2026-12-05T23:06:47Z"
+    },
+    {
+      "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "link": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+      "summary": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal",
+      "date": "2026-12-05T22:00:06Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-brain-region-r.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-05T23:06:54Z"
+    },
+    {
+      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+      "link": "https://phys.org/news/2026-12-animals-dead-horse.html",
+      "summary": "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased ",
+      "date": "2026-12-05T22:00:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/why-do-animals-investi.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-05T23:06:54Z"
+    },
+    {
+      "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+      "link": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
+      "summary": "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. B",
+      "date": "2026-12-05T21:00:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discover-h-15.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-05T23:06:54Z"
+    },
     {
       "title": "Pestvogels, Plague and Waxwings",
       "link": "https://www.10000birds.com/pestvogels-plague-and-waxwings.htm?utm_source=rss&utm_medium=rss&utm_campaign=pestvogels-plague-and-waxwings",
@@ -5447,61 +5502,6 @@
       "category": "birds",
       "color": 1,
       "fetched_at": "2026-11-24T17:25:43Z"
-    },
-    {
-      "title": "Interview with 10,000 Birds Writers: Susan Wroble",
-      "link": "https://www.10000birds.com/interview-with-10000-birds-writers-susan-wroble.htm?utm_source=rss&utm_medium=rss&utm_campaign=interview-with-10000-birds-writers-susan-wroble",
-      "summary": "Denver-based children’s author Susan Wroble comes from a line of backyard birders… not surprising, given that the family name is Burd! How long have you been a birder, and how did ",
-      "date": "Tue, 24 Nov 2026 12Z",
-      "image": "https://www.10000birds.com/wp-content/uploads/2026/10/Susan-Wroble-Feeder.jpg",
-      "name": "10,000 Birds",
-      "category": "birds",
-      "color": 1,
-      "fetched_at": "2026-11-24T17:25:43Z"
-    },
-    {
-      "title": "Bird Guides of the World: Harold Wijts, Spain",
-      "link": "https://www.10000birds.com/bird-guides-of-the-world-harold-wijts-spain.htm?utm_source=rss&utm_medium=rss&utm_campaign=bird-guides-of-the-world-harold-wijts-spain",
-      "summary": "What is your favorite bird species? Woodchat Shrike, Common Sandpiper, Common Redstart. What is your name, and where do you live? My name is Harold Wijts, and I live in El Perelló,",
-      "date": "Tue, 24 Nov 2026 07Z",
-      "image": "https://www.10000birds.com/wp-content/uploads/2026/08/guide.jpg",
-      "name": "10,000 Birds",
-      "category": "birds",
-      "color": 1,
-      "fetched_at": "2026-11-24T17:25:43Z"
-    },
-    {
-      "title": "Bird Friendly Certification: 8 Requirements Coffee Farms Need to Satisify",
-      "link": "https://birdwatchinghq.com/bird-friendly-certification-requirements-for-coffee-farms/",
-      "summary": "In the world of coffee certifications, there’s one that soars above the rest—literally. The Smithsonian Bird Friendly certification is the gold standard when it comes to protecting",
-      "date": "2025-10-20T17:51:25Z",
-      "image": "https://birdwatchinghq.com/wp-content/uploads/2025/12/bird_friendly_logo_2-1024x1024.webp",
-      "name": "BWatching HQ",
-      "category": "birds",
-      "color": 4,
-      "fetched_at": "2026-11-24T17:25:46Z"
-    },
-    {
-      "title": "Outcry grows over Labour plan to exempt most brownfield sites from nature protection rules",
-      "link": "https://www.theguardian.com/politics/2026/nov/24/outcry-uk-plans-to-exempt-brownfield-sites-nature-protection-rules",
-      "summary": "Chancellor’s decision to exempt plots up to 1.5 hectares allows developers to dodge rules aiming to reverse wildlife declines An outcry is growing over the UK chancellor’s removal ",
-      "date": "2026-11-24T14:00:47Z",
-      "image": "https://i.guim.co.uk/img/media/70db042246f7182422a7e0e0e3daa3c5a80b3d3d/306_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0a09200e9675e6fbf9f036371b37b649",
-      "name": "Guardian",
-      "category": "wildlife",
-      "color": 5,
-      "fetched_at": "2026-11-24T17:25:47Z"
-    },
-    {
-      "title": "Their loss changed Appalachian forests for ever. Now the American chestnut is back",
-      "link": "https://www.theguardian.com/environment/2026/nov/24/american-chestnut-tree-restored-science-persistence-aoe",
-      "summary": "The trees have been functionally extinct in the US for nearly a century. But new techniques are creating plants resistant to the parasitic blight that almost wiped them out Jeff Wh",
-      "date": "2026-11-24T12:00:44Z",
-      "image": "https://i.guim.co.uk/img/media/19d572de0deb744dca26d27c2a0faab8192ac8b0/0_0_2813_2250/master/2813.jpg?width=140&quality=85&auto=format&fit=max&s=4d154293a76e85802c6ce6e9f0c0a6a5",
-      "name": "Guardian",
-      "category": "wildlife",
-      "color": 5,
-      "fetched_at": "2026-11-24T17:25:47Z"
     }
   ]
 }
