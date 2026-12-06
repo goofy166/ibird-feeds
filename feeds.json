@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-06T16:57:09Z",
-  "updated_utc": "2026-12-06T16:57:09Z",
+  "updated": "2026-12-06T23:12:35Z",
+  "updated_utc": "2026-12-06T23:12:35Z",
   "count": 500,
   "stories": [
+    {
+      "title": "I’m a Cross-Country Skier. Here’s What I Learned From a Ski Machine Workout Class in NYC.",
+      "link": "https://www.outsideonline.com/health/training-performance/nrthrn-strong-cross-country-skiing-workout-class/",
+      "summary": "I tried NRTHRN Strong's cross-country-inspired workout class. A week after taking the class, I felt stronger on my skis. The post I’m a Cross-Country Skier. Here’s What I Learned F",
+      "date": "2026-12-06T20:55:43Z",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/cross-country-skiier-red-suit.jpg?width=1200",
+      "name": "Outside Online",
+      "category": "wildlife",
+      "color": 9,
+      "fetched_at": "2026-12-06T23:12:25Z"
+    },
+    {
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "link": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+      "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pat",
+      "date": "2026-12-06T22:20:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-22-years-of-eleph-5.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-06T23:12:31Z"
+    },
     {
       "title": "Bird Conservation of the World: Red de Observadores de Aves y Vida Silvestre de Chile (ROC)",
       "link": "https://www.10000birds.com/bird-conservation-of-the-world-red-de-observadores-de-aves-y-vida-silvestre-de-chile-roc.htm?utm_source=rss&utm_medium=rss&utm_campaign=bird-conservation-of-the-world-red-de-observadores-de-aves-y-vida-silvestre-de-chile-roc",
@@ -5476,28 +5498,6 @@
       "summary": "Launched amid a historic low in youth reading enjoyment, the award will be decided by a joint panel of three adults and four young readers, who were selected from more than 4,000 a",
       "date": "Tue, 24 Nov 2026 20Z",
       "image": "https://th-thumbnailer.cdn-si-edu.com/-_FMpLNf7MqZ9RN9SHtopOQ1Y8o=/420x240/filters:focal(800x450:801x451)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/86/72/86728162-0ddc-43d7-9296-40fcc2c68992/image_1.png",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-11-25T02:10:32Z"
-    },
-    {
-      "title": "A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long",
-      "link": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/",
-      "summary": "Mathematicians have puzzled over the problem since the 19th century. An Anthropic researcher has used Claude to produce a proof, but humans may need years to understand how it work",
-      "date": "Tue, 24 Nov 2026 19Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/nZSuioRKSv4XTwfeD8qmbLdEK54=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/14/77/14777496-27b5-448e-974b-cbafb2787c3e/prime-numbers.jpg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-11-25T02:10:32Z"
-    },
-    {
-      "title": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
-      "link": "https://www.smithsonianmag.com/smart-news/in-the-heart-of-harlem-a-new-museum-tells-the-overlooked-story-of-civil-rights-movement-in-the-north-180989934/",
-      "summary": "The Urban Civil Rights Museum bills itself as the first museum to focus on the struggle for racial equality in the cities of the northern United States. It is also the first civil ",
-      "date": "Tue, 24 Nov 2026 18Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/itT-oqHXOMLZpMI55cdk3NeybHU=/420x240/filters:focal(1250x940:1251x941)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f6/ca/f6cac2cc-a67f-4da7-9329-65a717321340/ucrm_web-3.jpg",
       "name": "Smithsonian",
       "category": "insects",
       "color": 10,
