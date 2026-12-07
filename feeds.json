@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-06T23:12:35Z",
-  "updated_utc": "2026-12-06T23:12:35Z",
+  "updated": "2026-12-07T07:40:23Z",
+  "updated_utc": "2026-12-07T07:40:23Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Could wild beavers be reintroduced to a post-industrial landscape in Wigan?",
+      "link": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan",
+      "summary": "Council and conservation bodies say their proposal for former site of Bickershaw colliery would help tackle flooding and encourage biodiversity The small group huddled against the ",
+      "date": "2026-12-07T06:00:15Z",
+      "image": "https://i.guim.co.uk/img/media/ee3d25084c2efbef96d8bf6cdbc811357ec6af5b/710_0_7066_5656/master/7066.jpg?width=140&quality=85&auto=format&fit=max&s=6f6104a0eedafada081828d5c1a5d299",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-07T07:40:07Z"
+    },
+    {
+      "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+      "link": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe",
+      "summary": "Every year Oslo fells a giant spruce for Trafalgar Square. But as bark beetles spread through Europe’s warming forests, how long can the tradition survive? A few steps into Oslomar",
+      "date": "2026-12-07T06:00:18Z",
+      "image": "https://i.guim.co.uk/img/media/9536c34af4396b4a3b731e8a1ac1c264d1535ddb/0_7_7796_6237/master/7796.jpg?width=140&quality=85&auto=format&fit=max&s=915fa574b41db8ef8fc43536243d5a8e",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-07T07:40:07Z"
+    },
     {
       "title": "I’m a Cross-Country Skier. Here’s What I Learned From a Ski Machine Workout Class in NYC.",
       "link": "https://www.outsideonline.com/health/training-performance/nrthrn-strong-cross-country-skiing-workout-class/",
@@ -5480,28 +5502,6 @@
       "category": "wildlife",
       "color": 9,
       "fetched_at": "2026-11-25T02:10:31Z"
-    },
-    {
-      "title": "Germany’s Best-Kept Secret: Winter",
-      "link": "https://www.outsideonline.com/adventure-travel/destinations/europe/germanys-best-kept-secret-winter/",
-      "summary": "Is it possible to beat the crowds and see a wintry side of Europe few others do? All it takes is a yes. The post Germany’s Best-Kept Secret: Winter appeared first on Outside Online",
-      "date": "Tue, 24 Nov 2026 19Z",
-      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/Frankfurt_1124399090_1920x1080px.jpg?width=1200",
-      "name": "Outside Online",
-      "category": "wildlife",
-      "color": 9,
-      "fetched_at": "2026-11-25T02:10:31Z"
-    },
-    {
-      "title": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
-      "link": "https://www.smithsonianmag.com/smart-news/the-first-ever-childrens-booker-prize-revealed-its-eight-shortlisted-finalists-meet-the-four-young-judges-deciding-the-winner-180989940/",
-      "summary": "Launched amid a historic low in youth reading enjoyment, the award will be decided by a joint panel of three adults and four young readers, who were selected from more than 4,000 a",
-      "date": "Tue, 24 Nov 2026 20Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/-_FMpLNf7MqZ9RN9SHtopOQ1Y8o=/420x240/filters:focal(800x450:801x451)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/86/72/86728162-0ddc-43d7-9296-40fcc2c68992/image_1.png",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-11-25T02:10:32Z"
     }
   ]
 }
