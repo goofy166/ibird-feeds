@@ -1,8 +1,129 @@
 {
-  "updated": "2026-12-16T21:37:56Z",
-  "updated_utc": "2026-12-16T21:37:56Z",
+  "updated": "2026-12-17T02:09:24Z",
+  "updated_utc": "2026-12-17T02:09:24Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Who Is Looking Out for the Sharks? Inside Florida’s Heated Battle Over Baited Shark Dives.",
+      "link": "https://www.outsideonline.com/adventure-travel/news-analysis/florida-shark-diving-ban-safe-seas-act/",
+      "summary": "Fishermen blame shark-diving tours for a rise in stolen catches. Tour operators say they're the sharks' last line of defense. A shark scientist says the data doesn't settle it. The",
+      "date": "2026-12-16T22:20:44Z",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/Dark-Brown-Polaroid-Frames-Photo-Collage-2400-x-1350-px-6.png?width=1200",
+      "name": "Outside Online",
+      "category": "wildlife",
+      "color": 9,
+      "fetched_at": "2026-12-17T02:09:13Z"
+    },
+    {
+      "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+      "link": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+      "summary": "The trove was acquired by the Lyme Regis Museum and four partner institutions. It includes a partial skeleton of an ichthyosaur with a pterosaur inside its stomach, the skull of a ",
+      "date": "2026-12-16T22:01:01Z",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Firefly_in_the_night.jpg",
+      "name": "Smithsonian",
+      "category": "insects",
+      "color": 10,
+      "fetched_at": "2026-12-17T02:09:15Z"
+    },
+    {
+      "title": "Tamiflu may worsen survival among people who are critically ill with flu",
+      "link": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "The drug oseltamivir, better known as Tamiflu, has been tested on people who are critically ill with flu for the first time, and the results suggest it may worsen survival",
+      "date": "2026-12-16T23:30:00Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324310808.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-17T02:09:17Z"
+    },
+    {
+      "title": "Scientists reveal how Myo9b autoinhibition regulates RhoA activity and cell migration",
+      "link": "https://phys.org/news/2026-12-scientists-reveal-myo9b-autoinhibition-rhoa.html",
+      "summary": "A new study has revealed how the motor protein Myo9b restricts its own RhoA-inactivating activity. The C-terminal helical domain (HD) of one Myo9b molecule inserts into the catalyt",
+      "date": "2026-12-17T01:20:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-how-21.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "Elusive bacterium caught stealing carbon and nitrogen from living algae before they die",
+      "link": "https://phys.org/news/2026-12-elusive-bacterium-caught-carbon-nitrogen.html",
+      "summary": "When Lawrence Livermore National Laboratory (LLNL) scientist Xavier Mayali opened the incubator, there was a faint smell of decay. He lifted the test tube, gave it a swirl and saw ",
+      "date": "2026-12-17T00:00:04Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bacterium-on-trial-res.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "Newly identified gene variation boosts methionine and protein content in soybeans",
+      "link": "https://phys.org/news/2026-12-newly-gene-variation-boosts-methionine.html",
+      "summary": "Soybean (Glycine max) is a major global source of plant protein for food and feed. However, soybean protein is relatively low in sulfur-containing amino acids, particularly methion",
+      "date": "2026-12-16T23:40:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-identified-gene-1.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "Study reveals widespread microbial carbon limitation in northwest China's drylands",
+      "link": "https://phys.org/news/2026-12-reveals-widespread-microbial-carbon-limitation.html",
+      "summary": "Scientists have recently found that microbial communities in the low-productivity drylands of northwestern China are widely constrained by carbon (C) supply and that nitrogen (N) a",
+      "date": "2026-12-16T23:20:02Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/china-dryland.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "New alien animal species becomes established in New Caledonia at a rate of over one per month",
+      "link": "https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html",
+      "summary": "A study led by scientists from UMR IMBE (IRD), UMR ISYEB and PatriNat (French National Museum of Natural History) traces the arrival of alien fauna in New Caledonia since the end o",
+      "date": "2026-12-16T22:50:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/biological-invasions-i.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "How many gigantic sandworms exist in Dune? Seismology has an answer",
+      "link": "https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html",
+      "summary": "Seismology, the study of how vibrations travel, can reveal tsunamis on Earth or interiors of distant planets—now a UCL-led team has used it to estimate the number of sandworms on a",
+      "date": "2026-12-16T22:40:06Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dune.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "Dryland forests can keep growing even as heat and drought take a toll",
+      "link": "https://phys.org/news/2026-12-dryland-forests-drought-toll.html",
+      "summary": "Using 21 years of measurements from a pine forest at the edge of the desert and a detailed simulation model for the forest response to future climate, researchers identified early ",
+      "date": "2026-12-16T22:20:03Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dryland-forests-can-ke.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
+    {
+      "title": "Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement",
+      "link": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html",
+      "summary": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move—pointing to a potential ne",
+      "date": "2026-12-16T21:40:06Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cell-2.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T02:09:20Z"
+    },
     {
       "title": "Agreement would create Canada’s largest land-based protected area in Manitoba",
       "link": "https://www.birdwatchingdaily.com/news/conservation/seal-river-watershed-protection/",
@@ -5381,127 +5502,6 @@
       "category": "insects",
       "color": 12,
       "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
-      "link": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Anthropic employee Levent Alpöge has posted unverified solutions to eight long-standing puzzles in number theory, adding to the avalanche of mathematical AI breakthroughs",
-      "date": "Tue, 08 Dec 2026 17Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323531327.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
-      "link": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Pacemakers are generally safe, but can cause clots and infections. A study in a rat's heart suggests that injecting thousands of particles that regulate how it beats is an even les",
-      "date": "Tue, 08 Dec 2026 17Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323511382.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "Five mysteries of the deep Earth – and how we’re digging up answers",
-      "link": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "There is a surprising amount we still don't know about the dark interior of our planet, from what lies beneath volcanoes to how far down life survives",
-      "date": "Tue, 08 Dec 2026 16Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322103791.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "AI doomerism has gone mainstream but often overlooks the real risks",
-      "link": "https://www.newscientist.com/article/2595449-ai-doomerism-has-gone-mainstream-but-often-overlooks-the-real-risks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Industry insiders warned that AI could escape our control within the year and kill us all, but the true threat is likely to be less dramatic and more insidious, say experts",
-      "date": "Tue, 08 Dec 2026 14Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318743128.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "UK social media ban may force tech companies to drop infinite scrolling",
-      "link": "https://www.newscientist.com/article/2603084-uk-social-media-ban-may-force-tech-companies-to-drop-infinite-scrolling/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "The UK will ban children from using any social media platform that uses likes, infinite feeds or recommendation algorithms from 26 May 2027. But platforms that drop these sorts of ",
-      "date": "Tue, 08 Dec 2026 13Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323507880.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "This is the strangest first-contact story you will ever read. It’s brilliant",
-      "link": "https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "The Strangers by Naomi Alderman is a bold and experimental piece of work: part-memoir, part science-fiction novel, and wholly itself, says Emily H. Wilson",
-      "date": "Tue, 08 Dec 2026 11Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322793281.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "Is having red hair bad for your health? Our fiery-haired reporter finds out",
-      "link": "https://www.newscientist.com/article/2600362-is-having-red-hair-bad-for-your-health-our-fiery-haired-reporter-finds-out/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "The gene variants that give us red hair also have implications for health, from pain tolerance to risk of developing Parkinson's – and may even be becoming more common",
-      "date": "Tue, 08 Dec 2026 10Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321384489.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "2026 was the year overshooting the 1.5°C climate target became Plan A",
-      "link": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "\"Overshoot, peak, decline\" is the new mantra for emissions as the world struggles to keep the 1.5°C target alive",
-      "date": "Tue, 08 Dec 2026 10Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317593282.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "New research highlights Antarctic penguins' vulnerability and resilience to climate change",
-      "link": "https://phys.org/news/2026-12-highlights-antarctic-penguins-vulnerability-resilience.html",
-      "summary": "Climate change is rapidly altering marine ecosystems, especially in polar regions. In Antarctica, declining sea ice and retreating glaciers leave an uncertain future for penguins, ",
-      "date": "2026-12-08T20:00:15Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-scientist-wearing-co.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-08T20:12:41Z"
-    },
-    {
-      "title": "In the 'tree of life,' some branches might be impossible to untangle",
-      "link": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
-      "summary": "A new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called \"tree of life,\" the conceptual framework that maps the an",
-      "date": "2026-12-08T20:00:07Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/in-the-tree-of-life-so.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-08T20:12:41Z"
-    },
-    {
-      "title": "Largest tropical marine forest documented off Brazil",
-      "link": "https://phys.org/news/2026-12-largest-tropical-marine-forest-documented.html",
-      "summary": "Brazilian researchers have documented what they say is the world's largest tropical marine forest, a vast ecosystem of algae that plays an important role in the ocean's carbon cycl",
-      "date": "2026-12-08T19:41:16Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-forest-is-made-up.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-08T20:12:41Z"
     }
   ]
 }
