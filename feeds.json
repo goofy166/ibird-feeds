@@ -1,8 +1,107 @@
 {
-  "updated": "2026-12-17T02:09:24Z",
-  "updated_utc": "2026-12-17T02:09:24Z",
+  "updated": "2026-12-17T09:32:44Z",
+  "updated_utc": "2026-12-17T09:32:44Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Spare a thought for Britain’s songbirds as they fight to survive this winter",
+      "link": "https://www.theguardian.com/news/2026/dec/17/britain-songbirds-at-risk-this-winter",
+      "summary": "Predictions of a colder winter than usual could spell trouble for small birds, which need to eat a third of their body weight a day to survive We’re not the only creatures that nee",
+      "date": "2026-12-17T06:00:06Z",
+      "image": "https://i.guim.co.uk/img/media/b7950049176c1ed408d6c6d3e303a9eae605c8f0/431_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e182949ca741e423a36e16d85f154e1c",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-17T09:32:29Z"
+    },
+    {
+      "title": "Country diary: Back and forth go the sanderlings, like the Keystone Cops | Lev Parikian",
+      "link": "https://www.theguardian.com/environment/2026/dec/17/country-diary-back-and-forth-go-the-sanderlings-like-the-keystone-cops",
+      "summary": "Ryde, Isle of Wight: It looks like a game, the way they chase the receding water then retreat in haste – but this is life and death stuff for them There’s a particular flavour to a",
+      "date": "2026-12-17T05:30:04Z",
+      "image": "https://i.guim.co.uk/img/media/064a1715e09b9b7744cafab90f54e893bb235ad7/320_27_2382_1905/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=b858bcf15f0bd561686da385c846bb02",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-17T09:32:29Z"
+    },
+    {
+      "title": "Explosive volcano may have caused ancient AMOC shutdown",
+      "link": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago",
+      "date": "Thu, 17 Dec 2026 09Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324309506.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-17T09:32:39Z"
+    },
+    {
+      "title": "What was inside the hundreds of documents the US government released on UFOs?",
+      "link": "https://www.newscientist.com/article/2595235-the-us-government-released-hundreds-of-documents-on-ufos-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Starting in May of 2026, the US government began releasing huge batches of internal documents on possible alien sightings",
+      "date": "Thu, 17 Dec 2026 07Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317693711.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-17T09:32:39Z"
+    },
+    {
+      "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "link": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
+      "summary": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence",
+      "date": "2026-12-17T04:20:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/improving-the-consiste.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T09:32:41Z"
+    },
+    {
+      "title": "The link between protein synthesis errors and hereditary diseases is stronger than previously thought",
+      "link": "https://phys.org/news/2026-12-link-protein-synthesis-errors-hereditary.html",
+      "summary": "Metabolic activity between cells rapidly breaks down proteins. Since faulty proteins are quickly degraded, errors made by the ribosomes that produce them have mostly been considere",
+      "date": "2026-12-17T04:00:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-link-between-prote.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T09:32:41Z"
+    },
+    {
+      "title": "What's killing Pacific Northwest's tree of life? Discovery helps explain the decline of yellow cedar",
+      "link": "https://phys.org/news/2026-12-pacific-northwest-tree-life-discovery.html",
+      "summary": "Indigenous people in the Pacific Northwest call it the Tree of Life. Economically, the yellow cedar is one of Canada's most prized lumber commodities, and for decades researchers h",
+      "date": "2026-12-17T03:50:02Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/whats-killing-pacific-1.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T09:32:41Z"
+    },
+    {
+      "title": "AI helps map 180 million acres of Western Canada to test farming practices",
+      "link": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
+      "summary": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments",
+      "date": "2026-12-17T03:20:02Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeding-resilience-in.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T09:32:41Z"
+    },
+    {
+      "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
+      "link": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
+      "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arra",
+      "date": "2026-12-17T03:00:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-supr.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-17T09:32:41Z"
+    },
     {
       "title": "Who Is Looking Out for the Sharks? Inside Florida’s Heated Battle Over Baited Shark Dives.",
       "link": "https://www.outsideonline.com/adventure-travel/news-analysis/florida-shark-diving-ban-safe-seas-act/",
@@ -5403,105 +5502,6 @@
       "category": "wildlife",
       "color": 9,
       "fetched_at": "2026-12-08T20:12:34Z"
-    },
-    {
-      "title": "I Tested the Helly Hansen Women’s Crew Midlayer Jacket 2.0 on a Boat and in Boston’s Chilly Fall Weather. Here’s My Verdict.",
-      "link": "https://www.outsideonline.com/outdoor-gear/clothing-apparel/helly-hansen-womens-crew-midlayer-jacket/",
-      "summary": "Outside’s senior health editor reviews her favorite jacket: the Helly Hansen Women’s Crew Midlayer Jacket 2.0. The post I Tested the Helly Hansen Women’s Crew Midlayer Jacket 2.0 o",
-      "date": "Tue, 08 Dec 2026 10Z",
-      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/helly-hansen-womens-crew-midlayer-jacket_h.jpg?width=1200",
-      "name": "Outside Online",
-      "category": "wildlife",
-      "color": 9,
-      "fetched_at": "2026-12-08T20:12:34Z"
-    },
-    {
-      "title": "After Years of Controversy, Notre-Dame Cathedral Unveils Six Brand-New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
-      "link": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
-      "summary": "The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn flak from heritage groups and praise for keeping the cathedr",
-      "date": "Tue, 08 Dec 2026 19Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/Ry6C1swbRCVlpFDs_hIwZR4lpRE=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/57/3c/573c2453-01d3-48b4-a547-26e43c889b75/gettyimages-2308127722.jpg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-12-08T20:12:36Z"
-    },
-    {
-      "title": "A Rare, Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
-      "link": "https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/",
-      "summary": "Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current \"super\" El Niño. They've only documented eight individuals of this species in the",
-      "date": "Tue, 08 Dec 2026 18Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/SpTuyW5GES42cFrBKUxg2Pn26LM=/420x240/filters:focal(719x431:720x432)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a4/e8/a4e8f8e7-8ac4-479c-9d2d-e23328b5432b/hydrophis_platurus_32924548.jpg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-12-08T20:12:36Z"
-    },
-    {
-      "title": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
-      "link": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
-      "summary": "The novel technique allowed researchers to collect genetic information from humpback whales foraging off the coast of British Columbia, Canada, without bothering the creatures. Mos",
-      "date": "Tue, 08 Dec 2026 16Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/Ho7JTOofJ4ONf2qx-QFmQtatJYg=/420x240/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-12-08T20:12:36Z"
-    },
-    {
-      "title": "Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?",
-      "link": "https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/",
-      "summary": "Researchers think it's highly unlikely that the wallabies swam to Indonesia's Fordata Island on their own. That would push back the earliest known evidence of humans deliberately t",
-      "date": "Tue, 08 Dec 2026 15Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/5Lelu65uGxmN35pK5o-TbxCooFk=/420x240/filters:focal(590x332:591x333)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/c7/5dc72c95-5c4f-4390-bacb-254db1793317/wallaby_-_newsroom.jpg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-12-08T20:12:36Z"
-    },
-    {
-      "title": "The 2026 Words of the Year Are Here. From Slopaganda to Maxxing, the Choices Highlight Angst in the Age of A.I.",
-      "link": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/",
-      "summary": "The words selected by major English-language dictionaries overwhelmingly reflect an online and anxious world hyper-focused on the future. But one dark-horse pick, \"human,\" might po",
-      "date": "2026-12-07T19:36:34Z",
-      "image": "https://th-thumbnailer.cdn-si-edu.com/iZySFEW5Zok9FBnF6Y6NfL9Bo5g=/420x240/filters:focal(1920x1280:1921x1281)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9d/b7/9db70e68-e861-47ca-83dd-8b2455f059ee/3840px-camera_zoom_burst_on_a_microsoft_computer_keyboard_in_tuntorp_8.jpg",
-      "name": "Smithsonian",
-      "category": "insects",
-      "color": 10,
-      "fetched_at": "2026-12-08T20:12:36Z"
-    },
-    {
-      "title": "You’re never home alone thanks to these common critters",
-      "link": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
-      "summary": "Spiders and insects top the list of most common animals that live indoors, based on submissions to an iNaturalist project called Never Home Alone.",
-      "date": "Tue, 08 Dec 2026 15Z",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_EG_common-bugs_main.jpg?w=798",
-      "name": "Science News",
-      "category": "insects",
-      "color": 11,
-      "fetched_at": "2026-12-08T20:12:37Z"
-    },
-    {
-      "title": "Covid variants like perijove emerge in people with persistent infections",
-      "link": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "New covid-19 variants like PJ.2.1, also known as perijove, emerge in “super-evolvers” – immunocompromised people with persistent infections",
-      "date": "Tue, 08 Dec 2026 19Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323523928.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
-    },
-    {
-      "title": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
-      "link": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Brain damage can cause epilepsy to emerge in adulthood, but a study in mice suggests that inducing hibernation can prevent the condition, raising hopes that this approach may one d",
-      "date": "Tue, 08 Dec 2026 18Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323524628_c4fb4a.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-08T20:12:38Z"
     }
   ]
 }
