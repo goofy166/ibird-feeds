@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-19T04:49:31Z",
-  "updated_utc": "2026-12-19T04:49:31Z",
+  "updated": "2026-12-19T10:35:24Z",
+  "updated_utc": "2026-12-19T10:35:24Z",
   "count": 500,
   "stories": [
+    {
+      "title": "6 little brown birds at your winter feeder, and how to sort them out",
+      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/winter-sparrows-feeder-id-guide/",
+      "summary": "Six brown, streaky birds can look identical at first glance—here's the single field mark that unlocks each one.",
+      "date": "2026-12-19T10:30:00Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/6-little-brown-birds-at-your-winter-feeder-and-how-to-sort-them-out-1a5eeb.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-19T10:35:01Z"
+    },
+    {
+      "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
+      "link": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
+      "summary": "Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation When Hannah Usher heard that Wonky Tail, an affectio",
+      "date": "2026-12-19T06:00:30Z",
+      "image": "https://i.guim.co.uk/img/media/df0c94b41748d1e0bbd561b5452ed57e7f916dda/208_779_1031_825/master/1031.jpg?width=140&quality=85&auto=format&fit=max&s=08ae3994da15368ccd5ef1a49fa70f04",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-19T10:35:08Z"
+    },
+    {
+      "title": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
+      "link": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Some of the biggest mathematical breakthroughs of all time are being announced in social media posts with scant explanation or detail – that's just not good enough, says Matthew Sp",
+      "date": "2026-12-19T06:00:00Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324531623.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-19T10:35:18Z"
+    },
+    {
+      "title": "Are some trees immortal?",
+      "link": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
+      "summary": "Ancient trees can grow for hundreds or thousands of years. But could some actually be immortal?",
+      "date": "2026-12-19T10:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/XGUWjZaDxR8fhv5EpLcErX-1920-80.jpg",
+      "name": "Live Science",
+      "category": "insects",
+      "color": 14,
+      "fetched_at": "2026-12-19T10:35:22Z"
+    },
     {
       "title": "Barbados shooting swamps turn into refuges for declining shorebirds",
       "link": "https://www.birdwatchingdaily.com/news/conservation/barbados-shorebird-swamps-refuge/",
@@ -5458,50 +5502,6 @@
       "category": "insects",
       "color": 13,
       "fetched_at": "2026-12-11T20:40:17Z"
-    },
-    {
-      "title": "Fishing pressure linked to shifts in reef species interactions",
-      "link": "https://phys.org/news/2026-12-fishing-pressure-linked-shifts-reef.html",
-      "summary": "Marine scientists have found that shark and large predatory fish habitats overlapped more extensively in an area where sharks have been heavily fished, which could have significant",
-      "date": "2026-12-11T15:20:02Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/bull-shark.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-11T20:40:17Z"
-    },
-    {
-      "title": "Lizards prefer to poop seeds in sunny spots, helping light-seeking plants get out of the shade",
-      "link": "https://phys.org/news/2026-12-lizards-poop-seeds-sunny.html",
-      "summary": "By eating fruit and later pooping out the seeds somewhere else, lizards play a significant role in seed dispersal, aiding in the spread of plants. Many species of lizards also like",
-      "date": "2026-12-11T14:00:08Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lizards-prefer-to-poop-2.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-11T20:40:17Z"
-    },
-    {
-      "title": "Japanese pickle waste has probiotic effects on broiler chicks",
-      "link": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
-      "summary": "Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed plain commercial feed, a ",
-      "date": "2026-12-11T14:00:02Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/japanese-pickle-waste.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-11T20:40:17Z"
-    },
-    {
-      "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
-      "link": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
-      "summary": "Astronomers searched 2 trillion stars in thousands of galaxies for signs of alien intelligence in the largest-ever SETI survey of its kind. Despite a null result, the survey left r",
-      "date": "2026-12-11T17:25:54Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/wkgNuPjx9sgvaJGKL5tice-1920-80.jpg",
-      "name": "Live Science",
-      "category": "insects",
-      "color": 14,
-      "fetched_at": "2026-12-11T20:40:18Z"
     }
   ]
 }
