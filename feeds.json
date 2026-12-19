@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-19T19:41:29Z",
-  "updated_utc": "2026-12-19T19:41:29Z",
+  "updated": "2026-12-19T22:54:31Z",
+  "updated_utc": "2026-12-19T22:54:31Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Redpoll, siskin, or goldfinch? how to sort out winter’s brown finches",
+      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/redpoll-siskin-goldfinch-id/",
+      "summary": "Three small, streaky finches crowd winter feeders across much of the country—here's how to tell them apart at a glance.",
+      "date": "2026-12-19T20:00:00Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/redpoll-siskin-or-goldfinch-how-to-sort-out-winters-brown-finches-b13901.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-19T22:54:07Z"
+    },
+    {
+      "title": "A turning point for Monterey Bay sea life?",
+      "link": "https://www.mercurynews.com/2026/12/19/a-turning-point-for-monterey-bay-sea-life/",
+      "summary": "“This feels like an off-the-cliff moment.”",
+      "date": "2026-12-19T21:28:31Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/12/MCH-L-SEALIFE-1220-05.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2026-12-19T22:54:19Z"
+    },
+    {
+      "title": "New shrew found hiding out in the Rockies",
+      "link": "https://phys.org/news/2026-12-shrew-rockies.html",
+      "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal dis",
+      "date": "2026-12-19T20:30:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-19T22:54:28Z"
+    },
     {
       "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
       "link": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
@@ -5465,39 +5498,6 @@
       "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
       "date": "2026-12-11T15:32:05Z",
       "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323742661.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-11T20:40:15Z"
-    },
-    {
-      "title": "Could Dune’s thousand-year religious propaganda programme ever really work?",
-      "link": "https://www.newscientist.com/article/2604050-the-real-world-precedents-of-dunes-bene-gesserit-religious-propaganda-programme/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "In advance of the third film in Denis Villeneuve’s Dune adaptation, columnist Annalee Newitz wonders if the Bene Gesserit’s project to manipulate people with myths over thousands o",
-      "date": "2026-12-11T11:00:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322764100.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-11T20:40:15Z"
-    },
-    {
-      "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
-      "link": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "In the year 1054, half the world's astronomers told of a star exploding in the sky. Nearly a millennium later, researchers think they may know why the other half kept quiet",
-      "date": "2026-12-11T10:30:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321916414.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-11T20:40:15Z"
-    },
-    {
-      "title": "Royal Society winner Kit Chapman on what the alchemists did for science",
-      "link": "https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "The New Scientist Book Club is reading Kit Chapman's The Age of Alchemy in December. He spoke to Alison Flood about how he wrote this history of chemistry",
-      "date": "2026-12-11T10:00:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI320161113.jpg",
       "name": "New Scientist",
       "category": "insects",
       "color": 12,
