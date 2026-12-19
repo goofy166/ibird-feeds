@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-19T15:46:21Z",
-  "updated_utc": "2026-12-19T15:46:21Z",
+  "updated": "2026-12-19T19:41:29Z",
+  "updated_utc": "2026-12-19T19:41:29Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "link": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "summary": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to ",
+      "date": "2026-12-19T17:00:02Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detail-of-a-yeast-ring.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-19T19:41:25Z"
+    },
     {
       "title": "Why a hawk can eat so much it struggles to fly",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/hawk-too-heavy-to-fly/",
@@ -5487,17 +5498,6 @@
       "summary": "The New Scientist Book Club is reading Kit Chapman's The Age of Alchemy in December. He spoke to Alison Flood about how he wrote this history of chemistry",
       "date": "2026-12-11T10:00:00Z",
       "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI320161113.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-11T20:40:15Z"
-    },
-    {
-      "title": "Your favourite movies give away a lot about your personality",
-      "link": "https://www.newscientist.com/article/2604028-your-favourite-movies-give-away-a-lot-about-your-personality/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Researchers have found that film preferences map onto a popular model of psychology that distils the “Big 5” personality traits. Columnist David Robson explores how what we watch c",
-      "date": "2026-12-11T09:00:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323877971.jpg",
       "name": "New Scientist",
       "category": "insects",
       "color": 12,
