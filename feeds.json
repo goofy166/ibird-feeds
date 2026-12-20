@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-19T22:54:31Z",
-  "updated_utc": "2026-12-19T22:54:31Z",
+  "updated": "2026-12-20T01:46:10Z",
+  "updated_utc": "2026-12-20T01:46:10Z",
   "count": 500,
   "stories": [
+    {
+      "title": "New Farm Bill expands voluntary conservation funding for grassland and farmland birds",
+      "link": "https://www.birdwatchingdaily.com/news/conservation/farm-bill-bird-habitat-funding/",
+      "summary": "The Farm, Food, and National Security Act of 2026 strengthens incentive programs that help farmers, ranchers, and forest landowners restore habitat for declining bird populations.",
+      "date": "2026-12-20T01:19:01Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/new-farm-bill-expands-voluntary-conservation-funding-for-grassland-and-farmland-birds-62cecf.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-20T01:45:47Z"
+    },
+    {
+      "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+      "link": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+      "summary": "Oxygen is essential to most complex life on Earth today. Yet our planet's atmosphere was not always rich in oxygen. Billions of years ago, microorganisms capable of producing oxyge",
+      "date": "2026-12-19T23:20:02Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surviving-is-not-thriv.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-20T01:46:07Z"
+    },
     {
       "title": "Redpoll, siskin, or goldfinch? how to sort out winter’s brown finches",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/redpoll-siskin-goldfinch-id/",
@@ -5476,28 +5498,6 @@
       "summary": "Mice that did vigorous exercise for about 9 hours a week, the equivalent of around 11 to 15 hours a week in people, showed signs of accelerated ageing, but it's unclear whether thi",
       "date": "2026-12-11T17:50:46Z",
       "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323739031.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-11T20:40:15Z"
-    },
-    {
-      "title": "Rare mutation in man with exceptional memory boosts recall when engineered into mice",
-      "link": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "A man's \"highly superior\" memory has largely been pinpointed to a rare genetic mutation, which seemed to improve the recall of mice that were engineered to carry it",
-      "date": "2026-12-11T16:53:58Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323750756_2a2104.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-11T20:40:15Z"
-    },
-    {
-      "title": "Fusion reactor in China smashes duration power record",
-      "link": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
-      "date": "2026-12-11T15:32:05Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323742661.jpg",
       "name": "New Scientist",
       "category": "insects",
       "color": 12,
