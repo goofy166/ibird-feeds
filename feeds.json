@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-20T23:18:34Z",
-  "updated_utc": "2026-12-20T23:18:34Z",
+  "updated": "2026-12-21T05:06:00Z",
+  "updated_utc": "2026-12-21T05:06:00Z",
   "count": 500,
   "stories": [
+    {
+      "title": "High Seas Treaty moves to action as nations meet to protect ocean-crossing seabirds",
+      "link": "https://www.birdwatchingdaily.com/news/conservation/high-seas-treaty-seabirds/",
+      "summary": "As the UN's High Seas Treaty moves from agreement to action, conservationists are using seabird tracking data to shape new ocean protections far from shore.",
+      "date": "2026-12-20T23:37:55Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/high-seas-treaty-moves-to-action-as-nations-meet-to-protect-ocean-crossing-seabirds-abac82.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-21T05:05:38Z"
+    },
+    {
+      "title": "Sugar transport in plants is key to crop yields and plant protection",
+      "link": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+      "summary": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during ",
+      "date": "2026-12-21T00:30:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/2-wissenschaftlerinnen.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-21T05:05:56Z"
+    },
+    {
+      "title": "Using satellites and traditional knowledge to map nature's grocery store",
+      "link": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+      "summary": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make norther",
+      "date": "2026-12-20T23:30:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-satellites-and-t.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-21T05:05:56Z"
+    },
     {
       "title": "How many birds do cats kill in the US each year? The real numbers",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/how-many-birds-cats-kill/",
@@ -5465,39 +5498,6 @@
       "summary": "If a smart bird feeder has been on your wish list, Kiwibit’s Black Friday sale is worth a look. The Kiwibit Bird Feeder 2 is down to $159.99, $80 off […]",
       "date": "2026-11-25T14:54:47Z",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Eopsaltria_australis_-_Mogo_Campground.jpg",
-      "name": "BWatching Daily",
-      "category": "birds",
-      "color": 0,
-      "fetched_at": "2026-12-11T20:39:57Z"
-    },
-    {
-      "title": "Birds of Texas",
-      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/birds-by-state/birds-of-texas/",
-      "summary": "The birds you're most likely to see across the Lone Star State — with a photo, size and quick ID for each, grouped by type.",
-      "date": "Thu, 17 Sep 2026 12Z",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Juvenile_Raggiana_Bird-of-Paradise.jpg",
-      "name": "BWatching Daily",
-      "category": "birds",
-      "color": 0,
-      "fetched_at": "2026-12-11T20:39:57Z"
-    },
-    {
-      "title": "Birds of Florida",
-      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/birds-by-state/birds-of-florida/",
-      "summary": "The birds you're most likely to see across the Sunshine State — with a photo, size and quick ID for each, grouped by type.",
-      "date": "Thu, 17 Sep 2026 12Z",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Phalacrocorax_carbo_-Wexford%2C_Ireland-8.jpg",
-      "name": "BWatching Daily",
-      "category": "birds",
-      "color": 0,
-      "fetched_at": "2026-12-11T20:39:57Z"
-    },
-    {
-      "title": "Hummingbirds are flocking south in their thousands as migration begins",
-      "link": "https://www.birdwatchingdaily.com/news/birdwatching/hummingbirds-are-flocking-south-in-their-thousands-as-migration-begins/",
-      "summary": "Here’s where thousands of Hummingbirds are migrating to – and where you can catch it. Fall migration is now underway across the U.S., and some of the nation’s favorite birds […]",
-      "date": "2026-09-12T14:05:24Z",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Phalacrocorax_carbo_-Wexford%2C_Ireland-8.jpg",
       "name": "BWatching Daily",
       "category": "birds",
       "color": 0,
