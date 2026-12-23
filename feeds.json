@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-23T00:18:00Z",
-  "updated_utc": "2026-12-23T00:18:00Z",
+  "updated": "2026-12-23T07:00:20Z",
+  "updated_utc": "2026-12-23T07:00:20Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
+      "link": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
+      "summary": "The cells of complex organisms like animals, plants and fungi are eukaryotic—they contain a membrane-bound nucleus and organelles. The building blocks of these membranes are fatty ",
+      "date": "2026-12-23T02:40:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enlarged-image-of-asga.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-23T07:00:16Z"
+    },
+    {
+      "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+      "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+      "summary": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor",
+      "date": "2026-12-23T00:40:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-23T07:00:16Z"
+    },
     {
       "title": "Feeding birds this winter? Here’s what the research says about feeders and well-being",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/feeding-birds-wellbeing-study/",
@@ -5480,28 +5502,6 @@
       "category": "insects",
       "color": 12,
       "fetched_at": "2026-12-16T00:59:33Z"
-    },
-    {
-      "title": "Study reveals how increasing temperatures impact male fertility",
-      "link": "https://phys.org/news/2026-12-reveals-temperatures-impact-male-fertility.html",
-      "summary": "New research shows how male and female reproductive systems respond differently to rising temperatures—with females better able to protect their DNA, while males are more vulnerabl",
-      "date": "2026-12-16T00:00:04Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-reveals-how-incr.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-16T00:59:35Z"
-    },
-    {
-      "title": "Grass carp with an edited cholesterol receptor gene better withstand reovirus infection",
-      "link": "https://phys.org/news/2026-12-grass-carp-cholesterol-receptor-gene.html",
-      "summary": "Scientists have uncovered a novel molecular mechanism by which grass carp reovirus (GCRV) reprograms host lipid metabolism. They found that a signaling cascade involving retinoic a",
-      "date": "2026-12-15T23:40:04Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-reveals-how-gras.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-16T00:59:35Z"
     }
   ]
 }
