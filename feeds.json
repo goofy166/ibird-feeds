@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-23T20:31:57Z",
-  "updated_utc": "2026-12-23T20:31:57Z",
+  "updated": "2026-12-24T01:17:51Z",
+  "updated_utc": "2026-12-24T01:17:51Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Arborvitae Care and Growing Tips",
+      "link": "https://www.birdsandblooms.com/gardening/growing-trees-shrubs-grasses/arborvitae-care/",
+      "summary": "These popular trees are eco-marvels of shelter and support. Learn how to grow arborvitae in your yard and which critters will appreciate it! The post Arborvitae Care and Growing Ti",
+      "date": "Thu, 12 Nov 2026 15Z",
+      "image": "https://www.birdsandblooms.com/wp-content/uploads/2026/11/GettyImages-2239812636-scaled.jpg?fit=700,1024",
+      "name": "Birds & Blooms",
+      "category": "birds",
+      "color": 2,
+      "fetched_at": "2026-12-24T01:17:33Z"
+    },
+    {
+      "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+      "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+      "summary": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dinin",
+      "date": "2026-12-23T21:24:19Z",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/bO7uAwd2zyn_Ic7irCyP-90yXXk=/420x240/filters:focal(693x442:694x443)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/46/5d46ab71-1ca1-4063-9f33-6512fd7cfeeb/.jpg",
+      "name": "Smithsonian",
+      "category": "insects",
+      "color": 10,
+      "fetched_at": "2026-12-24T01:17:43Z"
+    },
+    {
+      "title": "'Bobwhite!' Male quail put an individual twist on their namesake call",
+      "link": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html",
+      "summary": "The bobwhite quail is known for the piercing \"bob-white\" call for which it's named. While these calls might sound the same to us, biologists at the University of Cincinnati discove",
+      "date": "2026-12-23T22:40:03Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bobwhite-this-quail-th-1.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-24T01:17:47Z"
+    },
+    {
+      "title": "Zebra finches use the same brain clock to remember songs and sing them",
+      "link": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
+      "summary": "The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds le",
+      "date": "2026-12-23T21:20:04Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/memory-clocks.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-24T01:17:47Z"
+    },
+    {
+      "title": "'Bat-friendly' amber lighting may not be so bat-friendly after all",
+      "link": "https://phys.org/news/2026-12-friendly-amber.html",
+      "summary": "Switching to \"wildlife-friendly\" LED lights may not be enough to protect a rare species of bat, say scientists at the University of Bath, who have published new research highlighti",
+      "date": "2026-12-23T21:00:08Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-finds-bat-fr.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-24T01:17:47Z"
+    },
     {
       "title": "Gray Catbird Species Spotlight: 10 Interesting Facts!",
       "link": "https://birdwatchinghq.com/gray-catbird-interesting-facts/",
@@ -5447,61 +5502,6 @@
       "category": "birds",
       "color": 4,
       "fetched_at": "2026-12-16T12:16:20Z"
-    },
-    {
-      "title": "Scarlet Tanager Species Spotlight: 10 Interesting Facts!",
-      "link": "https://birdwatchinghq.com/scarlet-tanager-interesting-facts/",
-      "summary": "Today, I want to introduce you to the Scarlet Tanager. Many people find it surprising that these BEAUTIFUL birds spend their summers breeding in North America. Once the weather sta",
-      "date": "2025-10-17T17:43:57Z",
-      "image": "https://birdwatchinghq.com/wp-content/uploads/2025/12/male_scarlet_tanager_2.jpg",
-      "name": "BWatching HQ",
-      "category": "birds",
-      "color": 4,
-      "fetched_at": "2026-12-16T12:16:20Z"
-    },
-    {
-      "title": "The plants with ingenious defences against butterfly eggs",
-      "link": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
-      "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillars Caterpillars can strip plant leaves bare, but one plant has fought bac",
-      "date": "2026-12-16T06:00:31Z",
-      "image": "https://i.guim.co.uk/img/media/c96e45f8c99a37e752e6cbf3e52686b4317d98a6/243_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=dc16698be2faeb06fe7eea9f9e0b43a5",
-      "name": "Guardian",
-      "category": "wildlife",
-      "color": 5,
-      "fetched_at": "2026-12-16T12:16:21Z"
-    },
-    {
-      "title": "Country diary: Feeding upside down? It’s a piece of cake for a grey squirrel | Claire Stares",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/country-diary-feeding-upside-down-its-a-piece-of-cake-for-a-grey-squirrel",
-      "summary": "Langstone, Hampshire: They are dominating the bird feeders, in part due to their unique physiology, which enables all manner of eating techniques Moving the bird feeders from the r",
-      "date": "2026-12-16T05:30:29Z",
-      "image": "https://i.guim.co.uk/img/media/659f63bec52a6e5db2a9ee0dadba6790df2decfc/0_857_3825_3060/master/3825.jpg?width=140&quality=85&auto=format&fit=max&s=a098e6473404a97f567759549b12c811",
-      "name": "Guardian",
-      "category": "wildlife",
-      "color": 5,
-      "fetched_at": "2026-12-16T12:16:21Z"
-    },
-    {
-      "title": "Death Valley’s Lake Manly returns after historic rainfall",
-      "link": "https://earthsky.org/earth/death-valley-lake-manly-dec-2026/",
-      "summary": "On December 1, 2026, Death Valley received nearly a year's worth of rain. That led to the temporary formation of Lake Manly at Badwater Basin. The post Death Valley’s Lake Manly re",
-      "date": "2026-12-16T11:03:00Z",
-      "image": "https://earthsky.org/upl/2026/12/Lake-Manly-Death-Valley-Dec-1-2026-NPS-scaled-e1797343144959.jpg",
-      "name": "EarthSky",
-      "category": "wildlife",
-      "color": 6,
-      "fetched_at": "2026-12-16T12:16:22Z"
-    },
-    {
-      "title": "Large and Small Magellanic Clouds shine in southern skies",
-      "link": "https://earthsky.org/clusters-nebulae-galaxies/magellanic-clouds-large-small/",
-      "summary": "The Magellanic Clouds are 2 small galaxies that orbit the Milky Way. Noticeable features of the southern sky, they have been observed for generations. The post Large and Small Mage",
-      "date": "2026-12-16T10:45:00Z",
-      "image": "https://earthsky.org/upl/2025/10/LMC-SMC-aurora_Meiying-Lee_21Mar2026_New-Zealand.jpg",
-      "name": "EarthSky",
-      "category": "wildlife",
-      "color": 6,
-      "fetched_at": "2026-12-16T12:16:22Z"
     }
   ]
 }
