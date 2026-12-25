@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-24T21:54:52Z",
-  "updated_utc": "2026-12-24T21:54:52Z",
+  "updated": "2026-12-25T02:20:33Z",
+  "updated_utc": "2026-12-25T02:20:33Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Northern California’s largest state park is about to get even bigger",
+      "link": "https://www.mercurynews.com/2026/12/16/bay-area-state-park-to-expand-with-mountaintop-purchase/",
+      "summary": "3,800-acres of rugged wilderness is California’s largest state park land acquisition since 2014",
+      "date": "2026-12-16T20:42:39Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/12/SJM-L-COEPARK-01.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2026-12-25T02:20:22Z"
+    },
+    {
+      "title": "Bobcats, pumas and badgers: Photographer captures hidden world of Bay Area wildlife",
+      "link": "https://www.mercurynews.com/2026/12/16/photography-hidden-bay-area-wildlife/",
+      "summary": "A National Geographic Young Explorer's a fascinating exhibit in Berkeley, 'Wildlife Diaries: Encounters with Bay Area Fauna'",
+      "date": "2026-12-16T15:30:49Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/12/SJM-L-GOODTIMES-1216-03_e8ff5b.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2026-12-25T02:20:22Z"
+    },
     {
       "title": "Cuckolded male Prothonotary Warblers increase spying on neighbors, study finds",
       "link": "https://www.birdwatchingdaily.com/news/science/male-warblers-spy-neighbors-study/",
@@ -5480,28 +5502,6 @@
       "category": "birds",
       "color": 1,
       "fetched_at": "2026-12-16T21:37:35Z"
-    },
-    {
-      "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
-      "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity Foxes are no newcomers to London, having colonised the capita",
-      "date": "2026-12-16T18:11:18Z",
-      "image": "https://i.guim.co.uk/img/media/713058a493eaf4eedeceb9e18ddc29ff68d9c88c/534_0_3330_2664/master/3330.jpg?width=140&quality=85&auto=format&fit=max&s=847b3d43c3791ee4923f082d9a472c44",
-      "name": "Guardian",
-      "category": "wildlife",
-      "color": 5,
-      "fetched_at": "2026-12-16T21:37:40Z"
-    },
-    {
-      "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
-      "link": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
-      "summary": "The U.S. government released the 9th batch of its Pentagon UAP files on December 11, 2026, including the \"flying saucer\" wave over Washington, D.C. in 1952. The post Pentagon UAP f",
-      "date": "2026-12-16T12:39:00Z",
-      "image": "https://earthsky.org/upl/2026/12/flying-saucers-Washington-DC-July-19-1952-National-Archives-Washington-Post.jpg",
-      "name": "EarthSky",
-      "category": "wildlife",
-      "color": 6,
-      "fetched_at": "2026-12-16T21:37:42Z"
     }
   ]
 }
