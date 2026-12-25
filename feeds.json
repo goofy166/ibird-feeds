@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-25T02:20:33Z",
-  "updated_utc": "2026-12-25T02:20:33Z",
+  "updated": "2026-12-25T10:08:34Z",
+  "updated_utc": "2026-12-25T10:08:34Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
+      "link": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
+      "summary": "Encroachment on urban areas also thought to be driven by food scarcity, climate crisis and decline in bear hunting Volunteer patrols roam the streets at night, drones scan the surr",
+      "date": "2026-12-25T07:00:46Z",
+      "image": "https://i.guim.co.uk/img/media/c9a478af06a3ec5cd0d8863fdb0924cc3819db84/792_0_7920_6336/master/7920.jpg?width=140&quality=85&auto=format&fit=max&s=36c5ce145a39b06b6490520ac1c812f5",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-25T10:08:19Z"
+    },
+    {
+      "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+      "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem ",
+      "date": "2026-12-25T06:00:46Z",
+      "image": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bcbca4c842f73c5900bd39351b548888",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-25T10:08:19Z"
+    },
+    {
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a sn",
+      "date": "2026-12-25T05:00:46Z",
+      "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-25T10:08:19Z"
+    },
+    {
+      "title": "Why does an evergreen tree have a pyramid shape?",
+      "link": "https://earthsky.org/earth/evergreen-tree-shape/",
+      "summary": "Those who admire the pyramid shape of an evergreen tree might enjoy knowing that its shape has evolved in response to wind, snow, and light. The post Why does an evergreen tree hav",
+      "date": "2026-12-25T09:00:00Z",
+      "image": "https://earthsky.org/upl/2026/12/Evergreens-backlit-as-the-sunsets-Marcy-Curran-Cheyenne-Wyoming.jpg",
+      "name": "EarthSky",
+      "category": "wildlife",
+      "color": 6,
+      "fetched_at": "2026-12-25T10:08:20Z"
+    },
+    {
+      "title": "Why Misha Gurov Skis, Hikes, and Cold-Water Swims Carrying 42 Pounds of Swiss Cowbells",
+      "link": "https://www.outsideonline.com/outdoor-adventure/snow-sports/misha-gurov-swiss-cowbells-ski/",
+      "summary": "What started as a joke turned into an obsession with hauling heirloom Alpine brass up 6,500-foot peaks, across 185 miles of ski trails, and into freezing lakes. The post Why Misha ",
+      "date": "2026-12-25T10:05:22Z",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/Copy-of-Untitled-Design-10.jpg?width=1200",
+      "name": "Outside Online",
+      "category": "wildlife",
+      "color": 9,
+      "fetched_at": "2026-12-25T10:08:25Z"
+    },
     {
       "title": "Northern California’s largest state park is about to get even bigger",
       "link": "https://www.mercurynews.com/2026/12/16/bay-area-state-park-to-expand-with-mountaintop-purchase/",
@@ -5447,61 +5502,6 @@
       "category": "insects",
       "color": 13,
       "fetched_at": "2026-12-17T02:09:20Z"
-    },
-    {
-      "title": "Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement",
-      "link": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html",
-      "summary": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move—pointing to a potential ne",
-      "date": "2026-12-16T21:40:06Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cell-2.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-17T02:09:20Z"
-    },
-    {
-      "title": "Agreement would create Canada’s largest land-based protected area in Manitoba",
-      "link": "https://www.birdwatchingdaily.com/news/conservation/seal-river-watershed-protection/",
-      "summary": "A landmark deal among four First Nations, Manitoba, and the federal government would safeguard a 12-million-acre boreal watershed that supports tens of millions of breeding and mig",
-      "date": "2026-12-16T16:03:26Z",
-      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/agreement-would-create-canadas-largest-land-based-protected-area-in-manitoba-6589cb.jpg",
-      "name": "BWatching Daily",
-      "category": "birds",
-      "color": 0,
-      "fetched_at": "2026-12-16T21:37:32Z"
-    },
-    {
-      "title": "Friendly beach outreach helps nesting shorebirds, Audubon study finds",
-      "link": "https://www.birdwatchingdaily.com/news/science/friendly-faces-help-shorebird-nesting/",
-      "summary": "A new study of Audubon's Coastal Bird Stewardship Program finds that friendly, consistent outreach to beachgoers—not strict enforcement—helps nesting shorebirds relax and raise you",
-      "date": "2026-12-16T15:46:16Z",
-      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/friendly-beach-outreach-helps-nesting-shorebirds-audubon-study-finds-81978e.jpg",
-      "name": "BWatching Daily",
-      "category": "birds",
-      "color": 0,
-      "fetched_at": "2026-12-16T21:37:32Z"
-    },
-    {
-      "title": "Why male cardinals turn brilliant red but females don’t",
-      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/why-male-cardinals-are-red/",
-      "summary": "The answer comes down to diet, pigment chemistry, and what female cardinals are actually looking for in a mate.",
-      "date": "2026-12-16T14:00:00Z",
-      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/why-male-cardinals-turn-brilliant-red-but-females-dont-00d520.jpg",
-      "name": "BWatching Daily",
-      "category": "birds",
-      "color": 0,
-      "fetched_at": "2026-12-16T21:37:32Z"
-    },
-    {
-      "title": "Final Morning at The End of The World",
-      "link": "https://www.10000birds.com/final-morning-at-the-end-of-the-world.htm?utm_source=rss&utm_medium=rss&utm_campaign=final-morning-at-the-end-of-the-world",
-      "summary": "“Ruta del Fin del Mundo” – or “End of The World Route” – is emblazoned on Patagonian road signs and now permanently engraved in my mind after an utterly soul-enriching week soaking",
-      "date": "2026-12-16T18:00:00Z",
-      "image": "https://www.10000birds.com/wp-content/uploads/2026/12/upland-goose-7171-_1.jpg",
-      "name": "10,000 Birds",
-      "category": "birds",
-      "color": 1,
-      "fetched_at": "2026-12-16T21:37:35Z"
     }
   ]
 }
