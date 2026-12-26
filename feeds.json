@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-26T02:51:40Z",
-  "updated_utc": "2026-12-26T02:51:40Z",
+  "updated": "2026-12-26T09:39:52Z",
+  "updated_utc": "2026-12-26T09:39:52Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Year in wildlife – in pictures",
+      "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+      "summary": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading...",
+      "date": "2026-12-26T08:00:16Z",
+      "image": "https://i.guim.co.uk/img/media/7be6ba46c5a3d0a7fbb1c7381fd78256c1168460/893_328_3502_2801/master/3502.jpg?width=140&quality=85&auto=format&fit=max&s=dbe29bcfa47f11663f4580bbeee9560f",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-26T09:39:37Z"
+    },
+    {
+      "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
+      "link": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+      "summary": "The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of success From above, the Mesola forest look",
+      "date": "2026-12-26T06:00:14Z",
+      "image": "https://i.guim.co.uk/img/media/8c85fa79ad2ffe763d0e2e23516c6e02c71da676/287_187_1367_1093/master/1367.jpg?width=140&quality=85&auto=format&fit=max&s=90bfd2f190e23cdce479a4001eaab2c3",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-26T09:39:37Z"
+    },
     {
       "title": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
       "link": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know",
@@ -5480,28 +5502,6 @@
       "category": "wildlife",
       "color": 5,
       "fetched_at": "2026-12-17T09:32:29Z"
-    },
-    {
-      "title": "Country diary: Back and forth go the sanderlings, like the Keystone Cops | Lev Parikian",
-      "link": "https://www.theguardian.com/environment/2026/dec/17/country-diary-back-and-forth-go-the-sanderlings-like-the-keystone-cops",
-      "summary": "Ryde, Isle of Wight: It looks like a game, the way they chase the receding water then retreat in haste – but this is life and death stuff for them There’s a particular flavour to a",
-      "date": "2026-12-17T05:30:04Z",
-      "image": "https://i.guim.co.uk/img/media/064a1715e09b9b7744cafab90f54e893bb235ad7/320_27_2382_1905/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=b858bcf15f0bd561686da385c846bb02",
-      "name": "Guardian",
-      "category": "wildlife",
-      "color": 5,
-      "fetched_at": "2026-12-17T09:32:29Z"
-    },
-    {
-      "title": "Explosive volcano may have caused ancient AMOC shutdown",
-      "link": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago",
-      "date": "Thu, 17 Dec 2026 09Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324309506.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-17T09:32:39Z"
     }
   ]
 }
