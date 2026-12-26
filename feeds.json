@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-26T16:10:54Z",
-  "updated_utc": "2026-12-26T16:10:54Z",
+  "updated": "2026-12-26T20:43:58Z",
+  "updated_utc": "2026-12-26T20:43:58Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Bald Eagles lock talons in dramatic cartwheeling courtship flights",
+      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/bald-eagle-talon-lock-courtship/",
+      "summary": "From now through late winter, paired and prospecting Bald Eagles are performing one of the most spectacular displays in North American birding: a mid-air talon grab that sends both",
+      "date": "2026-12-26T20:00:00Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/bald-eagles-lock-talons-in-dramatic-cartwheeling-courtship-flights-19628e.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-26T20:43:35Z"
+    },
+    {
+      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+      "link": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+      "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
+      "date": "2026-12-26T18:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/zLBvbVLV4vKFLuYk94FM2U-1920-80.png",
+      "name": "Live Science",
+      "category": "insects",
+      "color": 14,
+      "fetched_at": "2026-12-26T20:43:55Z"
+    },
     {
       "title": "What is a group of Bald Eagles called? The name fits their reputation",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/group-of-bald-eagles-name/",
@@ -5480,28 +5502,6 @@
       "category": "insects",
       "color": 11,
       "fetched_at": "2026-12-17T16:24:27Z"
-    },
-    {
-      "title": "For a galactic getaway, build a stellar engine",
-      "link": "https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space",
-      "summary": "Stellar engines could take super-advanced aliens on cross-galaxy road trips.",
-      "date": "Thu, 17 Dec 2026 14Z",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/0127_tech-fic_main.jpg?w=800",
-      "name": "Science News",
-      "category": "insects",
-      "color": 11,
-      "fetched_at": "2026-12-17T16:24:27Z"
-    },
-    {
-      "title": "Covid restrictions caused a major flu strain to go extinct",
-      "link": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
-      "date": "Thu, 17 Dec 2026 13Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-17T16:24:28Z"
     }
   ]
 }
