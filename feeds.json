@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-27T19:33:14Z",
-  "updated_utc": "2026-12-27T19:33:14Z",
+  "updated": "2026-12-27T23:38:50Z",
+  "updated_utc": "2026-12-27T23:38:50Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Kea parrots may vocalize joy beyond play, new study finds",
+      "link": "https://www.birdwatchingdaily.com/news/science/kea-parrots-joy-beyond-play/",
+      "summary": "A new comparative study suggests kea warble calls may reflect contentment more broadly, not just playful moments, while chimpanzee laughter stays tied strictly to play.",
+      "date": "2026-12-27T22:03:22Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/kea-parrots-may-vocalize-joy-beyond-play-new-study-finds-455d1b.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-27T23:38:28Z"
+    },
+    {
+      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+      "link": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+      "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the Nation",
+      "date": "2026-12-27T22:00:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kea-and-dolphins-may-u.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-27T23:38:47Z"
+    },
+    {
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "link": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+      "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the",
+      "date": "2026-12-27T20:20:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-sex-could-pro.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-27T23:38:47Z"
+    },
     {
       "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
       "link": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
@@ -5469,39 +5502,6 @@
       "category": "insects",
       "color": 13,
       "fetched_at": "2026-12-17T21:03:03Z"
-    },
-    {
-      "title": "From dinosaurs to owls: The 170-million-year evolution of leg feathers",
-      "link": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
-      "summary": "What do the feathered legs of an owl have in common with those of a dinosaur that lived millions of years ago? More than we might expect. Modern birds represent the only branch of ",
-      "date": "2026-12-17T18:00:03Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/from-dinosaurs-to-owls-3.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-17T21:03:03Z"
-    },
-    {
-      "title": "Far from passive, sea sponges actively sense ocean currents",
-      "link": "https://phys.org/news/2026-12-passive-sea-sponges-ocean-currents.html",
-      "summary": "They might look motionless and unreactive, but new research shows deep-sea glass sponges actively sense ocean currents, adjusting their efforts to save energy when feeding.",
-      "date": "2026-12-17T16:40:09Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/far-from-passive-sea-s.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-17T21:03:03Z"
-    },
-    {
-      "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
-      "link": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
-      "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
-      "date": "Thu, 17 Dec 2026 20Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/HGiZzMqnDwsPtCEpHLEvSN-1920-80.png",
-      "name": "Live Science",
-      "category": "insects",
-      "color": 14,
-      "fetched_at": "2026-12-17T21:03:04Z"
     }
   ]
 }
