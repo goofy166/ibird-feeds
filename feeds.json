@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-27T00:30:59Z",
-  "updated_utc": "2026-12-27T00:30:59Z",
+  "updated": "2026-12-27T06:58:46Z",
+  "updated_utc": "2026-12-27T06:58:46Z",
   "count": 500,
   "stories": [
+    {
+      "title": "AI vs encryption – will our data be safe in 2027?",
+      "link": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure",
+      "date": "2026-12-27T06:00:00Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324925783.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-27T06:58:40Z"
+    },
     {
       "title": "Bald Eagles lock talons in dramatic cartwheeling courtship flights",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/bald-eagle-talon-lock-courtship/",
@@ -5491,17 +5502,6 @@
       "category": "insects",
       "color": 10,
       "fetched_at": "2026-12-17T16:24:26Z"
-    },
-    {
-      "title": "Excitement and career anxiety were mixed at a major AI conference",
-      "link": "https://www.sciencenews.org/article/ai-conference-report-neurips-anxious",
-      "summary": "At NeurIPS, researchers weighed what AI could do for science and what its growing capabilities might mean for the people who do it.",
-      "date": "Thu, 17 Dec 2026 16Z",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121526_KH_AI-meeting_main.jpg?w=800",
-      "name": "Science News",
-      "category": "insects",
-      "color": 11,
-      "fetched_at": "2026-12-17T16:24:27Z"
     }
   ]
 }
