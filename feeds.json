@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-27T23:38:50Z",
-  "updated_utc": "2026-12-27T23:38:50Z",
+  "updated": "2026-12-28T05:51:42Z",
+  "updated_utc": "2026-12-28T05:51:42Z",
   "count": 500,
   "stories": [
+    {
+      "title": "The photographs that defined 2026 – and the stories behind them",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+      "summary": "As the fallout from the Epstein files led to arrests, fires raged through Europe and the conflicts in Gaza and Ukraine continued. Still, there was joy and wonder to be found. Here,",
+      "date": "2026-12-28T05:00:11Z",
+      "image": "https://i.guim.co.uk/img/media/6fbe944bde5279ce5e2da7eb13d3dc0e741cdacb/466_0_2398_1919/master/2398.jpg?width=140&quality=85&auto=format&fit=max&s=14f8d78838bae5927be1beab32f5b74b",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-28T05:51:25Z"
+    },
     {
       "title": "Kea parrots may vocalize joy beyond play, new study finds",
       "link": "https://www.birdwatchingdaily.com/news/science/kea-parrots-joy-beyond-play/",
@@ -5487,17 +5498,6 @@
       "summary": "Behavioral traits such as boldness and sociability are influenced by many genes, some of which have previously been linked to personality in humans, according to a study by Gitanja",
       "date": "2026-12-17T19:00:11Z",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/shared-set-of-genes-in.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-17T21:03:03Z"
-    },
-    {
-      "title": "Christmas lights could be turned down and used differently to help protect night skies",
-      "link": "https://phys.org/news/2026-12-christmas-differently-night-skies.html",
-      "summary": "In December, towns and cities transform into illuminated festive landscapes. Streets sparkle with decorations, buildings become canvases for spectacular projections, and trees are ",
-      "date": "2026-12-17T18:40:04Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmas-lights.jpg",
       "name": "Phys.org",
       "category": "insects",
       "color": 13,
