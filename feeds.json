@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-29T00:54:17Z",
-  "updated_utc": "2026-12-29T00:54:17Z",
+  "updated": "2026-12-29T08:00:53Z",
+  "updated_utc": "2026-12-29T08:00:53Z",
   "count": 500,
   "stories": [
+    {
+      "title": "It’s been a warm December, and the garden is changed | Nigel Brown",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/country-diary-its-been-a-warm-december-and-the-garden-is-changed",
+      "summary": "Ynys Môn (Anglesey): Primroses and snowdrops are emerging, and I record an unlikely visitor in my moth trap If you are lucky enough to have a garden, take a close look – it might n",
+      "date": "2026-12-29T05:30:40Z",
+      "image": "https://i.guim.co.uk/img/media/57f93de96b8df3abc5e63965680cca4a8c598c45/0_48_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=7ce8a32efd4f6c8999ff0077d277f7db",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-29T08:00:38Z"
+    },
+    {
+      "title": "AI models boost early warning of grasshopper plagues",
+      "link": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, ",
+      "date": "2026-12-29T02:20:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-models-boost-early.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-29T08:00:49Z"
+    },
     {
       "title": "How hummingbirds drop their body temperature to survive freezing nights",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/hummingbird-torpor-body-temperature/",
@@ -5478,28 +5500,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-pacific-ocean-os.jpg",
       "name": "Phys.org",
       "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-18T14:54:40Z"
-    },
-    {
-      "title": "A hidden food shortage may limit young lobster survival",
-      "link": "https://phys.org/news/2026-12-hidden-food-shortage-limit-young.html",
-      "summary": "With more than 90% of U.S. lobster landings coming from the Gulf of Maine, the species is a vital cultural and economic resource for Maine and Atlantic Canada. The long-term health",
-      "date": "2026-12-18T12:40:02Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-hidden-food-shortage-1.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-18T14:54:40Z"
-    },
-    {
-      "title": "Under their wing: The human 'mothers' who led an ibis odyssey",
-      "link": "https://phys.org/news/2026-12-wing-human-mothers-ibis-odyssey.html",
-      "summary": "The aviary door opened, and 15 northern bald ibises flew off into the wild of a Spanish sky, leaving their two adoptive mothers behind in tears.",
-      "date": "2026-12-18T10:40:02Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ibis-foster-mother-esz.jpg",
-      "name": "Phys.org",
-      "category": "butterflies",
       "color": 13,
       "fetched_at": "2026-12-18T14:54:40Z"
     }
