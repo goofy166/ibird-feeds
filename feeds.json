@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-31T01:34:51Z",
-  "updated_utc": "2026-12-31T01:34:51Z",
+  "updated": "2026-12-31T09:10:55Z",
+  "updated_utc": "2026-12-31T09:10:55Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the fir",
+      "date": "2026-12-31T07:00:45Z",
+      "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=140&quality=85&auto=format&fit=max&s=23a4db666de0d6db54819222aa306270",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2026-12-31T09:10:39Z"
+    },
+    {
+      "title": "A turning point for Monterey Bay sea life?",
+      "link": "https://www.mercurynews.com/2026/12/19/a-turning-point-for-monterey-bay-sea-life/",
+      "summary": "“This feels like an off-the-cliff moment.”",
+      "date": "2026-12-19T21:28:31Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/12/MCH-L-SEALIFE-1220-05.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2026-12-31T09:10:43Z"
+    },
+    {
+      "title": "The best new science-fiction books of January 2027",
+      "link": "https://www.newscientist.com/article/2605544-the-best-new-science-fiction-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Fight Club author Chuck Palahniuk ventures into science fiction in January, but there are plenty of other sci-fi treats on offer this month as well, says Alison Flood",
+      "date": "Thu, 31 Dec 2026 09Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324527017.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-31T09:10:49Z"
+    },
+    {
+      "title": "Pig-organ transplants are gaining momentum like never before",
+      "link": "https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Three pig kidney transplant trials will start, or accelerate, in 2027, which may mean it isn't long before the procedure is routine",
+      "date": "Thu, 31 Dec 2026 08Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322770680.jpg",
+      "name": "New Scientist",
+      "category": "insects",
+      "color": 12,
+      "fetched_at": "2026-12-31T09:10:49Z"
+    },
     {
       "title": "Moose Cree First Nation protects North French River bird habitat from industrial development",
       "link": "https://www.birdwatchingdaily.com/news/conservation/moose-cree-north-french-river/",
@@ -5458,50 +5502,6 @@
       "category": "wildlife",
       "color": 6,
       "fetched_at": "2026-12-20T14:17:12Z"
-    },
-    {
-      "title": "2026 Ursid meteor shower: All you need to know",
-      "link": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/",
-      "summary": "The 2026 Ursid meteor shower competes with moonlight. Watch from the evening of December 21 through dawn on December 22, preferably just before dawn. The post 2026 Ursid meteor sho",
-      "date": "2026-12-20T12:00:00Z",
-      "image": "https://earthsky.org/upl/2025/12/Ursid-radiant-point-chart.jpg",
-      "name": "EarthSky",
-      "category": "wildlife",
-      "color": 6,
-      "fetched_at": "2026-12-20T14:17:12Z"
-    },
-    {
-      "title": "50 Years Later, These Historic Everest Photos Show How Much Has Changed",
-      "link": "https://www.outsideonline.com/outdoor-adventure/everest/everest-1976-american-expedition-photos/",
-      "summary": "This fall marked 50 years since the second American Everest expedition. Newly shared photos and an October reunion highlight a half century’s worth of changes. The post 50 Years La",
-      "date": "2026-12-20T10:12:42Z",
-      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/1976-american-everest-expedition-high-camp_h.jpg?width=1200",
-      "name": "Outside Online",
-      "category": "wildlife",
-      "color": 9,
-      "fetched_at": "2026-12-20T14:17:15Z"
-    },
-    {
-      "title": "Why Taking a Long Break From Training Could Actually Make You Fitter",
-      "link": "https://www.outsideonline.com/health/training-performance/training-break-time-off-fitness-study/",
-      "summary": "Feel like you can’t (temporarily) stop training? If you’re a never-miss-a-day endurance athlete, vacation researchers would like a word. The post Why Taking a Long Break From Train",
-      "date": "2026-12-20T10:05:04Z",
-      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/hammock.jpg?width=1200",
-      "name": "Outside Online",
-      "category": "wildlife",
-      "color": 9,
-      "fetched_at": "2026-12-20T14:17:15Z"
-    },
-    {
-      "title": "The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant",
-      "link": "https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "Adventures in space, disappearing ships and horrifying mutants all appear in Bethan Ackerley’s pick of the year’s best sci-fi films. But which was her favourite?",
-      "date": "2026-12-20T08:00:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324216196.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-20T14:17:19Z"
     }
   ]
 }
