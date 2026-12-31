@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-31T17:47:06Z",
-  "updated_utc": "2026-12-31T17:47:06Z",
+  "updated": "2026-12-31T23:22:51Z",
+  "updated_utc": "2026-12-31T23:22:51Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Pileated Woodpecker chisels big rectangular holes into trees",
+      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/pileated-woodpecker-rectangular-holes-winter/",
+      "summary": "North America's largest woodpecker is busy this winter chiseling out deep, squared-off cavities in dead wood to reach the carpenter ants hiding inside.",
+      "date": "Thu, 31 Dec 2026 20Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/pileated-woodpecker-chisels-big-rectangular-holes-into-trees-fea40d.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2026-12-31T23:22:28Z"
+    },
+    {
+      "title": "Colors of NEPA Winter: The Science of Winter Plumage",
+      "link": "https://www.10000birds.com/colors-of-nepa-winter-the-science-of-winter-plumage.htm?utm_source=rss&utm_medium=rss&utm_campaign=colors-of-nepa-winter-the-science-of-winter-plumage",
+      "summary": "Anyone who experiences a winter in Northeastern Pennsylvania knows how bland the landscape can get between December and March. Once the leaves drop from the oaks and maples, everyt",
+      "date": "Thu, 31 Dec 2026 19Z",
+      "image": "https://www.10000birds.com/wp-content/uploads/2026/12/IMG_7334.jpeg",
+      "name": "10,000 Birds",
+      "category": "birds",
+      "color": 1,
+      "fetched_at": "2026-12-31T23:22:31Z"
+    },
+    {
+      "title": "America's Wild Horses Embody the Spirit of the West. These Incredible Photographs Bring Their Beauty and Ways of Life to Light",
+      "link": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+      "summary": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the ch",
+      "date": "Thu, 31 Dec 2026 20Z",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/20FUakh2uGBOxhgBJnWAupExqYA=/420x240/filters:focal(746x377:747x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/6e/e56ea337-8b25-465d-abf1-13aeb0e15e2b/jamiebaldanza_trnp31.jpg",
+      "name": "Smithsonian",
+      "category": "insects",
+      "color": 10,
+      "fetched_at": "2026-12-31T23:22:43Z"
+    },
+    {
+      "title": "Turning plants into efficient biofactories",
+      "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considera",
+      "date": "2026-12-31T18:00:01Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tobacco-plants-carryin.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2026-12-31T23:22:48Z"
+    },
+    {
+      "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+      "link": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+      "summary": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
+      "date": "Thu, 31 Dec 2026 19Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ce8ynYKAvKXBT8LJfTttTe-1920-80.jpg",
+      "name": "Live Science",
+      "category": "insects",
+      "color": 14,
+      "fetched_at": "2026-12-31T23:22:49Z"
+    },
     {
       "title": "Why Red-tailed Hawks perch on highway lampposts all winter long",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/red-tailed-hawks-highway-lampposts/",
@@ -5447,61 +5502,6 @@
       "category": "insects",
       "color": 12,
       "fetched_at": "2026-12-21T14:50:26Z"
-    },
-    {
-      "title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
-      "link": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "An unprecedented bloom in octopus numbers around south-west England has brought opportunities and challenges for the fishing industry, raising questions about how to handle their i",
-      "date": "2026-12-21T08:00:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323745077.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-21T14:50:26Z"
-    },
-    {
-      "title": "Q&A: Your genome has its own particular architecture. It impacts your health more than you realize",
-      "link": "https://phys.org/news/2026-12-qa-genome-architecture-impacts-health.html",
-      "summary": "Your cells contain chromosomes made of double-stranded DNA. If the DNA in a single cell were stretched out end to end, it would reach nearly 6 feet (1.8 meters). To pack that much ",
-      "date": "2026-12-21T13:10:01Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/genome-4.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T14:50:28Z"
-    },
-    {
-      "title": "How water fleas assess the risk of being eaten",
-      "link": "https://phys.org/news/2026-12-fleas-eaten.html",
-      "summary": "How do prey animals perceive the risk of being eaten, and how do they react to it? Using the example of Daphnia, commonly known as water fleas, a team of biologists from the Univer",
-      "date": "2026-12-21T13:00:04Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-water-fleas-assess.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T14:50:28Z"
-    },
-    {
-      "title": "Turning high-yield feedstock crops into domestic oil factories",
-      "link": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
-      "summary": "There is rising U.S. demand for oil needed to make many industrial and household products, as well as to increase the supply of liquid fuels for aviation, maritime shipping and hea",
-      "date": "2026-12-21T12:00:05Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-high-yield-fee.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T14:50:28Z"
-    },
-    {
-      "title": "DNA could help track water contamination from leaky septic systems",
-      "link": "https://phys.org/news/2026-12-dna-track-contamination-leaky-septic.html",
-      "summary": "Researchers at the University of Cincinnati showed how mitochondrial DNA testing can help protect drinking water by tracking sources of contamination.",
-      "date": "2026-12-21T12:00:01Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dna-could-help-track-w-1.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T14:50:28Z"
     }
   ]
 }
