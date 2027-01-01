@@ -1,8 +1,118 @@
 {
-  "updated": "2027-01-01T15:42:27Z",
-  "updated_utc": "2027-01-01T15:42:27Z",
+  "updated": "2027-01-01T22:04:14Z",
+  "updated_utc": "2027-01-01T22:04:14Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Carolina Wrens Lean Hard on Suet in Cold Weather, Here’s How to Help",
+      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/carolina-wren-suet-cold-snap/",
+      "summary": "When a hard freeze shuts down the insect supply, suet becomes a lifeline for Carolina Wrens, but only if you keep it fresh and ice-free.",
+      "date": "2027-01-01T20:00:00Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/carolina-wrens-lean-hard-on-suet-in-cold-weather-heres-how-to-help-87afc2.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2027-01-01T22:03:51Z"
+    },
+    {
+      "title": "Golden Eagles gather across the West’s open country each winter",
+      "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/golden-eagles-winter-west/",
+      "summary": "Across sagebrush flats and grasslands from the Great Basin to the high plains, Golden Eagles are settling in for winter wherever jackrabbits and prairie dogs are thick on the groun",
+      "date": "2027-01-01T17:00:00Z",
+      "image": "https://www.birdwatchingdaily.com/wp-content/uploads/2026/12/golden-eagles-gather-across-the-wests-open-country-each-winter-db72e5.jpg",
+      "name": "BWatching Daily",
+      "category": "birds",
+      "color": 0,
+      "fetched_at": "2027-01-01T22:03:51Z"
+    },
+    {
+      "title": "Concluding the year: farewell to 2026",
+      "link": "https://www.10000birds.com/concluding-the-year-farewell-to-2026.htm?utm_source=rss&utm_medium=rss&utm_campaign=concluding-the-year-farewell-to-2026",
+      "summary": "December is far from my favourite month of the year. The days are short, with sunrise after 8am, sunset before 4pm, and the weather is often grey and miserable. The incentive to ge",
+      "date": "2027-01-01T16:59:00Z",
+      "image": "https://www.10000birds.com/wp-content/uploads/2026/12/PC292098-scaled.jpg",
+      "name": "10,000 Birds",
+      "category": "birds",
+      "color": 1,
+      "fetched_at": "2027-01-01T22:03:53Z"
+    },
+    {
+      "title": "Why is one Santa Clara persimmon tree more popular with warblers?",
+      "link": "https://www.mercurynews.com/2026/12/21/what-is-one-santa-clara-persimmon-tree-more-popular-with-warblers-2/",
+      "summary": "Birds can be very picky when it comes to dining on fruit.",
+      "date": "2026-12-21T14:30:57Z",
+      "image": "https://www.mercurynews.com/wp-content/uploads/2026/09/SJM-L-FALLFRUITS-0920-06.jpg?w=1400px&strip=all",
+      "name": "Mercury News",
+      "category": "wildlife",
+      "color": 8,
+      "fetched_at": "2027-01-01T22:04:03Z"
+    },
+    {
+      "title": "“Galileo” briefly brought science to Broadway",
+      "link": "https://www.sciencenews.org/article/galileo-musical-science-broadway-review",
+      "summary": "The rock musical fails to hit all the right notes but succeeds where it counts.",
+      "date": "2026-12-21T14:20:49Z",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121826_AM_Galileo-review_main.jpg?w=800",
+      "name": "Science News",
+      "category": "insects",
+      "color": 11,
+      "fetched_at": "2027-01-01T22:04:07Z"
+    },
+    {
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "link": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to b",
+      "date": "2027-01-01T19:00:06Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/embargoed-common-bacte.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2027-01-01T22:04:10Z"
+    },
+    {
+      "title": "New imaging technology spots genes that shape soybean roots",
+      "link": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+      "summary": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts ",
+      "date": "2027-01-01T19:00:04Z",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-imaging-technology-5.jpg",
+      "name": "Phys.org",
+      "category": "insects",
+      "color": 13,
+      "fetched_at": "2027-01-01T22:04:10Z"
+    },
+    {
+      "title": "Trees sway differently when they're thirsty — and footage from ski slopes and roads could finally tell us why",
+      "link": "https://www.livescience.com/planet-earth/plants/trees-sway-differently-when-theyre-thirsty-and-footage-from-ski-slopes-and-roads-could-finally-tell-us-why",
+      "summary": "Research presented at #AGU26 uses existing networks of cameras along highways and at ski resorts to monitor tree movements that can provide clues about water stress.",
+      "date": "2027-01-01T19:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/RE3WskcGL9hxuVyEUrT3Vj-1920-80.jpg",
+      "name": "Live Science",
+      "category": "insects",
+      "color": 14,
+      "fetched_at": "2027-01-01T22:04:11Z"
+    },
+    {
+      "title": "The 5 biggest mistakes people make when buying their first telescope",
+      "link": "https://www.livescience.com/products/optics/the-5-biggest-mistakes-people-make-when-buying-their-first-telescope",
+      "summary": "Here’s how to choose a telescope that will help reveal the night sky, not simply gather dust in a closet.",
+      "date": "2027-01-01T19:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/4KU6qv7ZjcfrBiQqHbany-1920-80.jpg",
+      "name": "Live Science",
+      "category": "insects",
+      "color": 14,
+      "fetched_at": "2027-01-01T22:04:11Z"
+    },
+    {
+      "title": "Artemis III to Chang'e-7: The biggest space missions coming in 2027",
+      "link": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
+      "summary": "Next year is shaping up to be an important time for space exploration, so let's look ahead to the biggest space missions coming in 2027.",
+      "date": "2027-01-01T16:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/HHmvZnEcE4D9HT9DtpNTij-1920-80.jpg",
+      "name": "Live Science",
+      "category": "insects",
+      "color": 14,
+      "fetched_at": "2027-01-01T22:04:11Z"
+    },
     {
       "title": "Dark-eyed Juncos flock to feeders every winter—here’s how to keep them coming",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/dark-eyed-junco-feeder-tips/",
@@ -5392,116 +5502,6 @@
       "category": "insects",
       "color": 13,
       "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
-      "link": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
-      "summary": "In summer 2025, Cornell researchers set out to test whether adding amendments to wetland soils could reduce methane emissions. They tested individual compounds that made sense for ",
-      "date": "2026-12-21T21:10:02Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/associate-professor-me.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "How a zebrafish egg forms its first two cells without splitting the yolk",
-      "link": "https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html",
-      "summary": "Unlike mammalian egg cells, a zebrafish egg is made up of a large yolk mass topped by a small cap of cytoplasm—the source of the future organism. How this cell cap carries out its ",
-      "date": "2026-12-21T21:00:01Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-mechanics-of-a-beg.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "Seeing inside cells in 3D with nanometer precision",
-      "link": "https://phys.org/news/2026-12-cells-3d-nanometer-precision.html",
-      "summary": "Understanding how cells function requires knowing precisely where their molecular components are located and how exactly they are arranged in three dimensions. However, imaging mul",
-      "date": "2026-12-21T20:40:03Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeing-inside-cells-in.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "RNA delivery by specialized nanoparticles could be used to treat muscular dystrophy",
-      "link": "https://phys.org/news/2026-12-rna-delivery-specialized-nanoparticles-muscular.html",
-      "summary": "Muscular dystrophy, a disease that affects about 250,000 people in the United States, is caused by genetic mutations that impair cells' ability to make proteins needed for normal m",
-      "date": "2026-12-21T20:00:13Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/man-in-wheelchair.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "Exploring the way methane sinks in Kyoto forests",
-      "link": "https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html",
-      "summary": "From their canopies to their soil, forests have been working overtime to keep pollution and the climate under control.",
-      "date": "2026-12-21T19:40:06Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-way-methane-sinks.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "Benin's 12 native palms have 246 uses. First‑ever inventory shows some face threat of extinction",
-      "link": "https://phys.org/news/2026-12-benin-native-palms-firstever-threat.html",
-      "summary": "Palm trees are an important part of West Africa's landscapes and people's lives. They're consumed as food and beverages by people and animals. They're also used in health care and ",
-      "date": "2026-12-21T19:30:01Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/benins-12-native-palms-2.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "Air pollution linked to faster biological aging in women",
-      "link": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
-      "summary": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men. One possible explanation is that women experience great",
-      "date": "2026-12-21T19:00:09Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/coal-fired-power-plant-1.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "Horseshoe crab with both male and female traits carried eggs and embryos in various stages of development",
-      "link": "https://phys.org/news/2026-12-horseshoe-crab-male-female-traits.html",
-      "summary": "American horseshoe crabs normally have either male or female traits, with differences most notably in their claspers but also in the external genital openings, called gonopores. Fe",
-      "date": "2026-12-21T19:00:04Z",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/horseshoe-crab-with-bo.jpg",
-      "name": "Phys.org",
-      "category": "insects",
-      "color": 13,
-      "fetched_at": "2026-12-21T22:28:09Z"
-    },
-    {
-      "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
-      "link": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
-      "summary": "Archaeologists found Clovis and Folsom spearpoints together in the same 12,900-year-old Wyoming sediment layer.",
-      "date": "2026-12-21T19:30:43Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/zGpLGf5NWzs5Rpyi3tkMoY-1920-80.png",
-      "name": "Live Science",
-      "category": "insects",
-      "color": 14,
-      "fetched_at": "2026-12-21T22:28:10Z"
-    },
-    {
-      "title": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
-      "link": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage",
-      "summary": "Researchers in Australia captured footage of a female humpback whale repeatedly diving to make eye contact with her stillborn calf and lying next to its body on the seafloor.",
-      "date": "2026-12-21T15:00:00Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/vjWSXx5vZTywZ9Qudpv2Ng-1920-80.jpg",
-      "name": "Live Science",
-      "category": "insects",
-      "color": 14,
-      "fetched_at": "2026-12-21T22:28:10Z"
     }
   ]
 }
