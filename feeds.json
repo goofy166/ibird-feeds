@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-31T23:22:51Z",
-  "updated_utc": "2026-12-31T23:22:51Z",
+  "updated": "2027-01-01T06:22:26Z",
+  "updated_utc": "2027-01-01T06:22:26Z",
   "count": 500,
   "stories": [
+    {
+      "title": "Why stoats turn white in winter",
+      "link": "https://www.theguardian.com/news/2027/jan/01/why-stoats-turn-white-in-winter",
+      "summary": "Adaptation helps mammal stay hidden from predators and prey in snowy landscapes Snow blanketing the ground looks picturesque but can ruin animals’ chances of remaining unseen. Rabb",
+      "date": "2027-01-01T06:00:13Z",
+      "image": "https://i.guim.co.uk/img/media/503935c80251f0d803f55235ec3df66260d84441/447_313_3279_2624/master/3279.jpg?width=140&quality=85&auto=format&fit=max&s=888e46dd904ac0f3940b6b8067e9e422",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2027-01-01T06:22:11Z"
+    },
+    {
+      "title": "Country diary: The flight of the fulmar is an antidote to the gloom | Mark Cocker",
+      "link": "https://www.theguardian.com/environment/2027/jan/01/country-diary-the-flight-of-the-fulmar-is-an-antidote-to-the-gloom",
+      "summary": "Crail, Fife: On a slate-grey unforgiving day, a close watch of these hardy gull-like birds is transformative The tide was out at this old fishing port, but the rain was in for the ",
+      "date": "2027-01-01T05:30:10Z",
+      "image": "https://i.guim.co.uk/img/media/61c6fd1c6e42de8275f0f695b068f6c243bba5d2/131_0_8115_6491/master/8115.jpg?width=140&quality=85&auto=format&fit=max&s=2c9e6d9936308ff6050724098537e53c",
+      "name": "Guardian",
+      "category": "wildlife",
+      "color": 5,
+      "fetched_at": "2027-01-01T06:22:11Z"
+    },
     {
       "title": "Pileated Woodpecker chisels big rectangular holes into trees",
       "link": "https://www.birdwatchingdaily.com/beginners/birding-faq/pileated-woodpecker-rectangular-holes-winter/",
@@ -5480,28 +5502,6 @@
       "category": "insects",
       "color": 11,
       "fetched_at": "2026-12-21T14:50:25Z"
-    },
-    {
-      "title": "Adrian Tchaikovsky chooses his favourite science-fiction novel",
-      "link": "https://www.newscientist.com/article/2604733-adrian-tchaikovsky-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, Adrian Tchaikovsky makes a case for a mysterious trip to an alien world",
-      "date": "2026-12-21T11:00:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI323883333.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-21T14:50:26Z"
-    },
-    {
-      "title": "A 70-year-old idea may make cold fusion possible within the next decade",
-      "link": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "summary": "The idea of generating cheap, abundant energy from cold fusion has long been on ice, but the revival of an old speculation may finally make it possible",
-      "date": "2026-12-21T10:30:00Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323024052.jpg",
-      "name": "New Scientist",
-      "category": "insects",
-      "color": 12,
-      "fetched_at": "2026-12-21T14:50:26Z"
     }
   ]
 }
